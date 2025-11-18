@@ -1,0 +1,91 @@
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+#main-heading {
+    font-family: 'Pacifico', cursive;
+    font-size: 48px;
+    font-weight: 400; 
+    color: #8a2be2; 
+    text-align:center ;
+    
+
+    
+    background-image: linear-gradient(to right, #8a2be2, #c83737, #e88c0c);
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    background-clip: text;
+    text-fill-color: transparent;
+    
+    
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.main-paragraph {
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.7;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    text-align: left;
+    text-indent: 50px; 
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+
+.main-paragraph::first-letter {
+    font-size: 250%; 
+    font-weight: bold;
+    color: #c83737; 
+    margin-right: 8px;
+    line-height: 1;
+}
+
+.main-paragraph::first-line {
+    font-variant: small-caps; 
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none; 
+    font-weight: bold;
+}
+
+a:link {
+    color: #007BFF; 
+}
+
+a:visited {
+    color: #6a0dad; 
+}
+
+a:hover {
+    color: #c83737; 
+    text-decoration: underline; 
+}
+
+a:active {
+    color: #ffc107; 
+}
+
+a:focus {
+    outline: 2px solid #007BFF; 
+    border-radius: 3px;
+}
+
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.lowercase {
+    text-transform: lowercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
